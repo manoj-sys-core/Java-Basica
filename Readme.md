@@ -14,7 +14,7 @@ To master **Core Java fundamentals** including OOP, Collections, Exception Handl
 📄 **Beginner to Intermediate Java Programming Notes**  
 Covers Core Java concepts with explanations, examples, and best practices.
 
-👉 **[Click here to view & download the PDF](assets/JAVA_Notes.pdf)**
+👉<a href="https://drive.google.com/file/d/12a_6fqhMARU0XICb8Vf_phoo08ULU94x/view?usp=sharing" >Click here to view & download the PDF</a>
 
 ---
 
